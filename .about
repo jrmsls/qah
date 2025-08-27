@@ -1,0 +1,1 @@
+Hybrid Qiling→angr (or triton) pipeline. Snapshot at hotspots, then solve with angr (or triton) to avoid path explosion

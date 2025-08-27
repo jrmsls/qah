@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Envs / IDE
+.venv/
+.venv*/
+.env
+.env.*
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Project-specific
+qah/path_boom
+qah/path_boom.exe
+qah/examples/rootfs/
+*.secret
+*.key
+*.pem
+*.crt
+node_modules/
+*.ipynb_checkpoints/
